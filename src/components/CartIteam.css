@@ -1,0 +1,429 @@
+.ranking {
+  min-height: 100vh;
+  background: #061052;
+  padding: 80px 8%;
+}
+
+.ranking-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 70px 55px;
+}
+
+.card {
+  background: linear-gradient(180deg, #34457b, #26346b);
+  border-radius: 28px;
+  padding: 22px;
+  color: white;
+}
+
+.image-box {
+  width: 100%;
+  height: 460px;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #ccc;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info {
+  margin-top: 22px;
+  height: 44px;
+  background: #4b5d93;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 20px;
+}
+
+.info div {
+  width: 1px;
+  height: 28px;
+  background: #aab3d3;
+}
+
+.info strong {
+  font-size: 24px;
+}
+
+.card h3 {
+  margin: 28px 0 45px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* quan trọng */
+  margin-top: 20px;
+}
+
+.bottom button {
+  width: 210px;
+  height: 54px;
+  border: none;
+  border-radius: 18px;
+  background: white;
+  color: #0075ff;
+  font-size: 22px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rank-box {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+}
+
+.rank-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.rank-box span {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+}
+.rank-box {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+}
+
+.rank-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.rank-box span {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+@media (max-width: 1024px) {
+  .ranking-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .ranking-list {
+    grid-template-columns: 1fr;
+  }
+
+  .image-box {
+    height: 380px;
+  }
+}
+.ranking-title {
+  text-align: center;
+  padding-top: 90px;
+  margin-bottom: 70px;
+}
+
+.ranking-title h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.ranking-title h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-top: 20px;
+}
+
+.search-box {
+  width: 560px;
+  height: 66px;
+  margin: 0 auto 140px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.13);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 18px;
+}
+
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.top-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 55px;
+  align-items: end;
+  margin-bottom: 90px;
+}
+
+.top-center {
+  transform: translateY(-150px);
+}
+
+.top-side {
+  transform: translateY(0);
+}
+
+.top-card {
+  min-height: 620px;
+}
+/* THANH TOAN  */
+.payment-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-modal {
+  width: 92%;
+  max-width: 1500px;
+  background: #151515;
+  color: white;
+  border-radius: 28px;
+  padding: 34px;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 40px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 28px;
+  top: 20px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 58px;
+  cursor: pointer;
+}
+
+.contestant-info {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin: 28px 0;
+}
+
+.contestant-info img {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.vote-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.vote-card {
+  background: #303030;
+  border-radius: 12px;
+  height: 135px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.vote-card.active {
+  background: #000;
+  border: 2px solid #777;
+}
+
+.vote-card h4 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.vote-card p {
+  font-size: 22px;
+}
+
+.total {
+  border-top: 3px dashed #777;
+  margin-top: 28px;
+  padding-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 24px;
+}
+
+.payment-right h3 {
+  text-align: right;
+  font-size: 26px;
+  margin-bottom: 35px;
+}
+
+.method-box {
+  background: #000;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.method {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.method.active {
+  background: #1d1d1d;
+}
+
+.method span {
+  font-size: 40px;
+}
+
+.method b {
+  margin-left: auto;
+  color: #e4002b;
+  font-size: 34px;
+}
+
+.agree {
+  font-size: 23px;
+  line-height: 1.8;
+  margin: 28px 0;
+}
+
+.pay-btn {
+  width: 100%;
+  height: 76px;
+  border: none;
+  border-radius: 16px;
+  background: #d90429;
+  color: white;
+  font-size: 26px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.method {
+  cursor: pointer;
+}
+
+.method.active {
+  background: #1f1f1f;
+}
+.image-box {
+  cursor: pointer;
+}
+.contestant-detail {
+  min-height: 100vh;
+  background: #04146b;
+  background-image: linear-gradient(
+      rgba(0, 0, 80, 0.3),
+      rgba(0, 0, 80, 0.3)
+    ),
+    url("/src/assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.contestant-detail button {
+  align-self: flex-start;
+
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+
+  padding: 10px 20px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  margin-bottom: 30px;
+
+  transition: 0.3s;
+}
+
+.contestant-detail button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.contestant-detail img {
+  width: 500px;
+  height: 700px;
+  object-fit: cover;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+  margin-bottom: 30px;
+}
+
+.contestant-detail h1 {
+  font-size: 54px;
+  font-weight: 800;
+
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.contestant-detail h2 {
+  font-size: 32px;
+  font-weight: 600;
+
+  margin-bottom: 20px;
+}
+
+.contestant-detail h3 {
+  font-size: 28px;
+  font-weight: 500;
+
+  margin-bottom: 15px;
+}
+
+.contestant-detail h3:last-child {
+  color: #ffd700;
+  font-weight: 700;
+}
